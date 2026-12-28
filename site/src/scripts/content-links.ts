@@ -32,10 +32,25 @@ function resolveRelative(stepBase: string, relPath: string): string {
   return `${url.pathname}${url.search}${url.hash}`;
 }
 
+// GitHub renders "> [!NOTE]" as a labelled alert; Astro prints the marker as text.
+// Strip it so the callout reads as a plain blockquote.
+const ALERT_MARKER = /^\s*\[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]\s*/i;
+
+function stripAlertMarkers(article: HTMLElement) {
+  article.querySelectorAll('blockquote').forEach((quote) => {
+    const first = quote.querySelector('p')?.firstChild;
+    if (first?.nodeType === Node.TEXT_NODE && ALERT_MARKER.test(first.textContent ?? '')) {
+      first.textContent = (first.textContent ?? '').replace(ALERT_MARKER, '');
+    }
+  });
+}
+
 export function fixContentLinks() {
   const configEl = document.getElementById('content-links-config');
   const article = document.querySelector('article[data-assets-base]') as HTMLElement | null;
   if (!configEl || !article) return;
+
+  stripAlertMarkers(article);
 
   const config = JSON.parse(configEl.textContent ?? '{}') as ContentLinksConfig;
   const { siteBase, stepBase, routeMap } = config;
