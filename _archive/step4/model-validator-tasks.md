@@ -30,7 +30,7 @@ There are two models being used for this Use Case:
 
 Both need to be approved for production use, before you can validate the UseCase.
 
-There are specific processes for each of these approvals. As a Model Validator, you are reponsible to ensure those processes have been completed and that both Models are approved for production use.
+There are specific processes for each of these approvals. As a Model Validator, you are responsible to ensure those processes have been completed and that both Models are approved for production use.
 
 Here are the two processes:
 
@@ -78,7 +78,7 @@ You have two new tasks:
 1. A Risk Assessment Task from the Model Onboarding Process
 2. A Corresponding Risk Assessment Questionnaire
 
-*Note:* You are not the only personna involved in those processes. For the sake of containing this bootcamp in one day, please go through the processes quickly.
+*Note:* You are not the only persona involved in those processes. For the sake of containing this bootcamp in one day, please go through the processes quickly.
 
 First, fill and submit the questionnaire (avoid identifying any Risks on the Model):<br>
 <img width="200" alt="First, fill and submit the questionnaire (avoid identifying any Risks on the Model):" src="./assets/valid_model_questionnaire.png">
@@ -125,7 +125,7 @@ And start the Model Lifecycle Process:<br>
 <img width="800" alt="And start the Model Lifecycle Process:" src="./assets/valid_model_start_lifecycle.png">
 
 Progress to the Model Lifecycle Process, up to the **Model Validation** stage.
-Just access your Task inbox and impersonate the various assignes to progree to the stage.
+Just access your Task inbox and impersonate the various assignees to progress to the stage.
 
 At this **Model Validation** stage, as a Model Validator you need to use a Model Monitoring/Evaluation system to evaluate the AI System. In this bootcamp, we will use watsonx.governance ModelManagement module.
 
@@ -140,11 +140,11 @@ Review the metrics and Select **Approved for production** (since all the metrics
 
 Going back to the home screen, on the **Tasks** tab, you should have to task remaining:
 1. the UseCase validation
-2. the UseCase/Model Risk Assessement Questionnaire.
+2. the UseCase/Model Risk Assessment Questionnaire.
 
-<img width="800" alt="the UseCase/Model Risk Assessement Questionnaire." src="./assets/valid_uc1_tasks.png">
+<img width="800" alt="the UseCase/Model Risk Assessment Questionnaire." src="./assets/valid_uc1_tasks.png">
 
-Start with the Risk Assessment Questionnaire. This is the last questionnaire. While the two first questionnaires were considering the Model and the UseCase independantly, this questionnaire is used to identify new Risks that are carried by the UseCase in conjuntion with the Model.
+Start with the Risk Assessment Questionnaire. This is the last questionnaire. While the two first questionnaires were considering the Model and the UseCase independently, this questionnaire is used to identify new Risks that are carried by the UseCase in conjunction with the Model.
 
 Please fill in the questionnaire such as no new Risk is identified. You can copy an Instructor Questionnaire at this stage to fill in the 9 questions:<br>
 <img width="250" alt="Please fill in the questionnaire such as no new Risk is identified. You can copy an Instructor Questionnaire..." src="./assets/valid_uc1_questionnaire.png">

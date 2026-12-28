@@ -21,7 +21,7 @@ This guide contains the Model Developer's lab for AI Governance, focusing on aut
 
 ### **Step 1 – Starting the development**
 
-As a delevoper or developer manager, you will start the development process from the governance console.
+As a developer or developer manager, you will start the development process from the governance console.
 
 Go back to the Use Case on the governance console. 
 
@@ -29,7 +29,7 @@ Access the Use Case, review the value of the field **technical owner**. If not s
 
 <img width="800" alt="Access the Use Case, review the value of the field technical owner. If not set, set the value to yourself and..." src="./assets/developer-nominate-yourself-technical-owner.png">
 
-The Use Case was approved for development, you were assigned or self-assigned this Use Case, just click on Action --> Start Use Case Developement and Validation process
+The Use Case was approved for development, you were assigned or self-assigned this Use Case, just click on Action --> Start Use Case Development and Validation process
 
 <img width="800" alt="The Use Case was approved for development, you were assigned or self-assigned this Use Case, just click on..." src="./assets/developer_starting_development.png">
 
@@ -37,7 +37,7 @@ This will kick-start the Development and Validation process:
 
 <img width="800" alt="This will kick-start the Development and Validation process:" src="./assets/developer_process_view.png">
 
-Next, you need to actually perform the developement of the AI System behind the Use Case, following the requirements:
+Next, you need to actually perform the development of the AI System behind the Use Case, following the requirements:
 
 ### Agentic RAG Capabilities for HR Policy Q&A:
 
@@ -51,7 +51,7 @@ As a developer, you will need to fulfill there requirements to develop the UseCa
 6. Support multilingual queries and inclusive language understanding
 
 
-Please ask your instructor to perform the actual development of the AI System. If no available, refer to this [guide](./model-developement.md) to perform the actual development on watsonx.ai but also to document your developement and setup the right evaluation metrics.
+Please ask your instructor to perform the actual development of the AI System. If no available, refer to this [guide](./model-development.md) to perform the actual development on watsonx.ai but also to document your development and setup the right evaluation metrics.
 We have streamlined all the work into a single Notebook.
 
 > **Note:** After following the guide, the RAG model for this use case is **created and tested** in the AI environment (here watsonx).
@@ -65,7 +65,7 @@ We have streamlined all the work into a single Notebook.
 
 ### **Step 2 – Review the documentation automatically updated on the Governance Console**
 
-Because watsonx is tighly integrated with Model Risk Governance, we were able to attach the new development to our Use Case within watsonx and that enables watsonx to directly update the Use Case in Model Risk Governance with the information coming from developement and testing. 
+Because watsonx is tightly integrated with Model Risk Governance, we were able to attach the new development to our Use Case within watsonx and that enables watsonx to directly update the Use Case in Model Risk Governance with the information coming from development and testing. 
 
 Go back to the Governance Console and to the Use Case, note that the status has changed to **Under development**
 
@@ -99,14 +99,14 @@ Go back to the Use Case, click on Actions --> Mark Development Complete
 Click on Continue and close the tab
 
 Next you can go back to the Use Case and **Submit for Validation**
-<img width="800" alt="Submit for Validaiton" src="./assets/developer_submit_for_validation.png">
+<img width="800" alt="Submit for Validation" src="./assets/developer_submit_for_validation.png">
 
 ### **Summary**
 
-You have sucessfully completed the developpment of the Use Case:
+You have successfully completed the development of the Use Case:
 1. You have attached your development to the UseCase from the Inventory
 2. You have reviewed the documentation that was automatically populated.
-3. You have selected a model from a Trustworthy provider IBM and have evaluated your developement with metrics adapted to the Use Case.
+3. You have selected a model from a Trustworthy provider IBM and have evaluated your development with metrics adapted to the Use Case.
 
 All this work have increased your chances to pass the validation and see your development be deployed to production.
 

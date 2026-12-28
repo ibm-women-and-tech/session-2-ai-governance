@@ -18,7 +18,7 @@ Click on a Metric to view all Metric Values collected so far. In this example, o
 
 ## Step 3: Execute the Notebook
 
-To push metric values to OpenPages programmatically, you will find an example [notebook](./notebook/push-metrics-to-openpages.ipynb), download the notebook and run it locally on your latop or in watsonx.ai Studio:
+To push metric values to OpenPages programmatically, you will find an example [notebook](./notebook/push-metrics-to-openpages.ipynb), download the notebook and run it locally on your laptop or in watsonx.ai Studio:
 
 1. **Setup Environment Variables:** Create a `.env` file with the following variables:
    - `WX_API_KEY`: IBM Cloud API Key

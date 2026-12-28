@@ -1,7 +1,7 @@
 # AIOps Engineer – Deploy and Track Model in Production
 
 > **Note:** **AIOps Engineer** or **AI Engineer** are responsible to deploy the AI Systems to a production deployment space.
-Please access this [Guide](./model-deployment.md) if you want to actually perform those task on watsonx, otherwise ask one of the instructor to perform the technical tasks for your behalf or just skip this step (you can upload a faulty dataset to simulate an incident later on). As a **AIOps Engineer**, you are still responsible to document your deployment on the Governance Console. See Deployment Responsabilities below:
+Please access this [Guide](./model-deployment.md) if you want to actually perform those task on watsonx, otherwise ask one of the instructor to perform the technical tasks for your behalf or just skip this step (you can upload a faulty dataset to simulate an incident later on). As a **AIOps Engineer**, you are still responsible to document your deployment on the Governance Console. See Deployment Responsibilities below:
 
 ---
 
@@ -38,9 +38,9 @@ Go to the home screen, on the **My Tasks**, you should find one task:
 
 <img width="800" alt="Deployment Approval Task" src="./assets/deployment-task-ai-committee-approval.png">
 
-This task is not assigned to the **AIOps engineer** but to the **AI Committe**. You need one last review and approval before proceeding to the Deployement.
+This task is not assigned to the **AIOps engineer** but to the **AI Committee**. You need one last review and approval before proceeding to the Deployment.
 
-Impersonate the **AI Committe**, and approve the Use Case for deployment:
+Impersonate the **AI Committee**, and approve the Use Case for deployment:
 
 <img width="800" alt="Deployment Approval" src="./assets/deployment-approve-uc.png">
 
@@ -59,7 +59,7 @@ Once the deployment is done, confirm the deployment on the Governance Console:
 
 <img width="800" alt="Confirm Deployment" src="./assets/deployment-confirm-deployment.png">
 
-In the end, your Use Case shoud look like this (with the status **In Operation**):
+In the end, your Use Case should look like this (with the status **In Operation**):
 
 <img width="800" alt="Use Case In Operation" src="./assets/deployment-in-operation.png">
 

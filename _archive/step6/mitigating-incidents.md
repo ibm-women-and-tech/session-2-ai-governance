@@ -14,7 +14,6 @@
 > 3. An **Issue** was automatically created and assigned to your user account
 >
 > Your Issue is waiting in your **My Tasks** inbox right now.
-> Full prep details: [Instructor Prep Guide](../../instructor-prep.md)
 
 ---
 

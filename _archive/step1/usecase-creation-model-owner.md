@@ -141,7 +141,7 @@ Other way is to open the Questionnaire Assessment from the the task menu. Go to 
 
 Other way is to open the Questionnaire Assessment from the main menu.
 * Click on the **Hamburger Menu**.
-* Go to **Assesment**.
+* Go to **Assessment**.
 * Select **Questionnaire Assessment**.
 
 <img width="800" alt="Select Questionnaire Assessment." src="./assets/usecase7.png">  
@@ -218,9 +218,9 @@ Always review the final list of risks assigned after submission to confirm they 
 
 Once both assessments are submitted, the risks will be assigned for the use case.
 
-- After the assesments Go back to your use case there you can See Risks associated in **Risk** List Section:
+- After the assessments Go back to your use case there you can See Risks associated in **Risk** List Section:
 
-<img width="800" alt="After the assesments Go back to your use case there you can See Risks associated in Risk List Section" src="./assets/Model50.png"> 
+<img width="800" alt="After the assessments Go back to your use case there you can See Risks associated in Risk List Section" src="./assets/Model50.png"> 
 
 - You can also see the EU AI Risk Category automatically set after the applicability assessment in the use case In **regulatory information** section. Proceed to add the **mandates** tab and click on **Add**
 
@@ -235,7 +235,7 @@ Once both assessments are submitted, the risks will be assigned for the use case
 <img width="800" alt="Now you can see in mandates section Mandates or Risk & Compliance Act are added. Make sure that you select the EU Artificial..." src="./assets/usecase53.png"> 
 
 
-Now you can proceed to the Risk assesment process by clicking on below link:
+Now you can proceed to the Risk assessment process by clicking on below link:
 
 * [Review and Assess Risk](./risk-review-rco.md)
 
@@ -244,7 +244,7 @@ Now you can proceed to the Risk assesment process by clicking on below link:
 
 ## Well Done!
 
-You have successfully created a **Model Use Case** and filled assesments in Watsonx.governance.
+You have successfully created a **Model Use Case** and filled assessments in Watsonx.governance.
 
 This enables:
 

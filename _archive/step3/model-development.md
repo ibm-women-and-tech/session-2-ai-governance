@@ -1,5 +1,5 @@
 
-# Model Developer's Guide to perform Model Developement on watsonx
+# Model Developer's Guide to perform Model Development on watsonx
 
 ## Overview
 
@@ -79,7 +79,7 @@ The Agentic RAG model is already developed and deployed. To access it:
 
 -> In this notebook, update the first cell:
 
-<img width="800" alt="In this notebook, update the first cell." src="./assets/developement-model0.png">
+<img width="800" alt="In this notebook, update the first cell." src="./assets/development-model0.png">
 
 - Use **watsonx_api_key** created initially Create API key
 - Use **ModelManagement Service ID** communicated by your instructor (he/she should have configured and connected a ModelManagement aka OpenScale instance for you)
@@ -96,28 +96,28 @@ Run the first cell and proceed with the rest of the notebook
 ---
 
 > **Note:** The Model Developer can use this Notebook for evaluation and integration.
-This is a development of a LanChain RAG Chain. This developement will be referenced with the unique name that you've chosen ("AGENTIC_RAG_LC_DEV_NAME") in the studio and monitoring will be defined in ModelManagement to start collecting metrics. For the following, the chosen name is "Agentic RAG Testing".
+This is a development of a LanChain RAG Chain. This development will be referenced with the unique name that you've chosen ("AGENTIC_RAG_LC_DEV_NAME") in the studio and monitoring will be defined in ModelManagement to start collecting metrics. For the following, the chosen name is "Agentic RAG Testing".
 
 ---
 
 ### **Step 2 – Access the Deployed Agentic RAG Model in the ModelManagement Console**
 
-Run the above notebook and then visualize the results in **IBM watsonx Openscale** Dashboard:
+Run the above notebook and then visualize the results in **IBM watsonx OpenScale** Dashboard:
 
 
 #### Using the ModelManagement / OpenScale UI:
 
-Access the **Openscale** dashboard, back to your IBM Cloud Account, on the watsonx.governance instance:
+Access the **OpenScale** dashboard, back to your IBM Cloud Account, on the watsonx.governance instance:
 <img width="800" alt="Access OpenScale" src="./assets/developer_openscale_accessing.png">
 
-Navigate to the **Detached Prompt Template** asset within the project on **Openscale** Dashboard, a.k.a ModelManagement, by filtering on project:
+Navigate to the **Detached Prompt Template** asset within the project on **OpenScale** Dashboard, a.k.a ModelManagement, by filtering on project:
 
 <img width="800" alt="OpenScale Dashboard" src="./assets/developer_openscale_dashboard.png">
 
 Click on Agentic RAG Testing
 <img width="800" alt="Click on Agentic RAG Testing" src="./assets/Model8.png">
 
-You have set up metric collection for the testing phase to evaluate your developement.
+You have set up metric collection for the testing phase to evaluate your development.
 
 
 ### **Step 3 – Access the Factsheet View of Detached Prompt Template**
@@ -253,7 +253,7 @@ Finally **Agentic RAG** getting tracked in **AI Use case**. Click on **Agentic R
 <img width="800" alt="Finally Agentic RAG getting tracked in AI Use case. Click on Agentic RAG Testing under asset record to view..." src="./assets/Model64.png"> 
 
 
-17. Now go back to the [Model Developer Tasks Guide](../step3/model-developer-tasks.md) to finish the developement declaration and start the validation process.
+17. Now go back to the [Model Developer Tasks Guide](../step3/model-developer-tasks.md) to finish the development declaration and start the validation process.
 
 > [!Note]
 > Model Developer has developed **Agentic RAG Detached prompt template** and Also onboarded it to **AI Use case**

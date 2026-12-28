@@ -19,8 +19,6 @@ The lab was restructured from a 6-step self-guided format into a 4-activity form
 
 All current participant-facing guides live in **[`../lab/`](../lab/)**.
 
-Instructor setup instructions are in **[`../instructor-prep.md`](../instructor-prep.md)**.
-
 ## Why these files are kept
 
 - Cross-reference for instructors who want full technical detail

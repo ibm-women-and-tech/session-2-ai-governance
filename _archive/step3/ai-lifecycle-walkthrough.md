@@ -179,7 +179,7 @@ An issue has already been detected on your assigned Use Case. Go to
 
 ### Role: Model Developer
 - [Developer Tasks — OpenPages governance console](./model-developer-tasks.md)
-- [Model Development — watsonx.ai notebook guide](./model-developement.md)
+- [Model Development — watsonx.ai notebook guide](./model-development.md)
 
 ### Role: Model Validator
 - [Validator Tasks — OpenPages governance console](../step4/model-validator-tasks.md)
