@@ -28,9 +28,9 @@ There are two models being used for this Use Case:
 1. A Granite Model from IBM
 2. An Agentic RAG Langchain Implementation that is using this Granite Model
 
-Both need to be approved for production use, before you can validate the UseCase.
+Both need to be approved for production use, before you can validate the Use Case.
 
-There are specific processes for each of these approvals. As a Model Validator, you are reponsible to ensure those processes have been completed and that both Models are approved for production use.
+There are specific processes for each of these approvals. As a Model Validator, you are responsible to ensure those processes have been completed and that both Models are approved for production use.
 
 Here are the two processes:
 
@@ -43,12 +43,12 @@ Please review the two workflows:<br>
 
 Next, you will click on each Model  records and quick-start the processes to get the two AI Systems approved for production use.
 
-First though, you need to start the overall UseCase Validation process, this can be achieved by clicking on the **Submit for Validation** button in the Actions menu of the UseCase record.
+First though, you need to start the overall Use Case Validation process, this can be achieved by clicking on the **Submit for Validation** button in the Actions menu of the Use Case record.
 
-<img width="800" alt="First though, you need to start the overall UseCase Validation process, this can be achieved by clicking on..." src="./assets/valid_uc_submit_for_validation.png">
+<img width="800" alt="First though, you need to start the overall Use Case Validation process, this can be achieved by clicking on..." src="./assets/valid_uc_submit_for_validation.png">
 
 
-*Note:* You can always proceed with the UseCase validation, but there is no point in investing some time to validate the UseCase when the underlying components are not approved for production.
+*Note:* You can always proceed with the Use Case validation, but there is no point in investing some time to validate the Use Case when the underlying components are not approved for production.
 
 
 ------------
@@ -78,7 +78,7 @@ You have two new tasks:
 1. A Risk Assessment Task from the Model Onboarding Process
 2. A Corresponding Risk Assessment Questionnaire
 
-*Note:* You are not the only personna involved in those processes. For the sake of containing this bootcamp in one day, please go through the processes quickly.
+*Note:* You are not the only persona involved in those processes. For the sake of containing this bootcamp in one day, please go through the processes quickly.
 
 First, fill and submit the questionnaire (avoid identifying any Risks on the Model):<br>
 <img width="200" alt="First, fill and submit the questionnaire (avoid identifying any Risks on the Model):" src="./assets/valid_model_questionnaire.png">
@@ -99,8 +99,8 @@ Then Click on Approve Foundation Model for Use:<br>
 If you go back to your task list, you should have less validation tasks:<br>
 <img width="800" alt="If you go back to your task list, you should have less validation tasks:" src="./assets/valid_model_model_approval_task_less.png">
 
-And if you go back to the UseCase record and the Model section, the IBM Granite foundation model is now **Approved for production Use**<br>
-<img width="800" alt="And if you go back to the UseCase record and the Model section, the IBM Granite foundation model is now..." src="./assets/valid_model_approved_for_deployment.png">
+And if you go back to the Use Case record and the Model section, the IBM Granite foundation model is now **Approved for production Use**<br>
+<img width="800" alt="And if you go back to the Use Case record and the Model section, the IBM Granite foundation model is now..." src="./assets/valid_model_approved_for_deployment.png">
 
 Well done!
 
@@ -110,7 +110,7 @@ The developer has chosen a Agentic RAG Langchain Implementation. That System nee
 
 Here is how to start the process:
 
-Go back to the UseCase record, locate the **Agentic RAG LangChain** record and click on it.
+Go back to the Use Case record, locate the **Agentic RAG LangChain** record and click on it.
 
 Fill in missing information like the external link (fill in dummy information, we haven't deploy the agent for real): <br>
 <img width="800" alt="Fill in missing information like the external link (fill in dummy information, we haven't deploy the agent..." src="./assets/valid_prompt_set_missing_external_url.png">
@@ -125,7 +125,7 @@ And start the Model Lifecycle Process:<br>
 <img width="800" alt="And start the Model Lifecycle Process:" src="./assets/valid_model_start_lifecycle.png">
 
 Progress to the Model Lifecycle Process, up to the **Model Validation** stage.
-Just access your Task inbox and impersonate the various assignes to progree to the stage.
+Just access your Task inbox and impersonate the various assignees to progress to the stage.
 
 At this **Model Validation** stage, as a Model Validator you need to use a Model Monitoring/Evaluation system to evaluate the AI System. In this bootcamp, we will use watsonx.governance ModelManagement module.
 
@@ -136,15 +136,15 @@ Once the evaluation has been performed, you should see the updated metrics in th
 
 Review the metrics and Select **Approved for production** (since all the metrics are Green)
 
-## 2 - Validating at the UseCase Level
+## 2 - Validating at the Use Case Level
 
 Going back to the home screen, on the **Tasks** tab, you should have to task remaining:
-1. the UseCase validation
-2. the UseCase/Model Risk Assessement Questionnaire.
+1. the Use Case validation
+2. the Use Case/Model Risk Assessment Questionnaire.
 
-<img width="800" alt="the UseCase/Model Risk Assessement Questionnaire." src="./assets/valid_uc1_tasks.png">
+<img width="800" alt="the Use Case/Model Risk Assessment Questionnaire." src="./assets/valid_uc1_tasks.png">
 
-Start with the Risk Assessment Questionnaire. This is the last questionnaire. While the two first questionnaires were considering the Model and the UseCase independantly, this questionnaire is used to identify new Risks that are carried by the UseCase in conjuntion with the Model.
+Start with the Risk Assessment Questionnaire. This is the last questionnaire. While the two first questionnaires were considering the Model and the Use Case independently, this questionnaire is used to identify new Risks that are carried by the Use Case in conjunction with the Model.
 
 Please fill in the questionnaire such as no new Risk is identified. You can copy an Instructor Questionnaire at this stage to fill in the 9 questions:<br>
 <img width="250" alt="Please fill in the questionnaire such as no new Risk is identified. You can copy an Instructor Questionnaire..." src="./assets/valid_uc1_questionnaire.png">
@@ -154,8 +154,8 @@ Please fill in the questionnaire such as no new Risk is identified. You can copy
 Going back to the HomeScreen on the Tasks tab, you should have only one task remaining, **one final task**:<br>
 <img width="800" alt="Going back to the HomeScreen on the Tasks tab, you should have only one task remaining, one final task:" src="./assets/valid_uc2_tasks.png">
 
-Access this task and review the UseCase, note you can see a graph of all related objects under this Use Case:<br>
-<img width="800" alt="Access this task and review the UseCase, note you can see a graph of all related objects under this Use Case:" src="./assets/valid_uc3_review.png">
+Access this task and review the Use Case, note you can see a graph of all related objects under this Use Case:<br>
+<img width="800" alt="Access this task and review the Use Case, note you can see a graph of all related objects under this Use Case:" src="./assets/valid_uc3_review.png">
 
 Make sure everything is **approved**, and then click on **Start Use Case Deployment Approval**<br>
 
@@ -182,6 +182,6 @@ By performing thorough validation, including test data evaluation, you support t
 
 ---
 
-[← Back to main guide](../../README.md)<br>
-[← Back to directory](../../guides-directory.md)
+[← Back to main guide](../../../../README.md)<br>
+[← Back to directory](../../../../guides-directory.md)
 

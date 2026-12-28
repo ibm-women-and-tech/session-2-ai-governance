@@ -42,7 +42,7 @@ As the Business Unit Leader, your role is to **approve or reject** a Use Case th
 
 ### 2. Review Risks Associated with the Use Case
 
-<img width="800" alt="Review Risks and Reviews associated with the UseCase." src="./assets/StakeholderReview_review.png">
+<img width="800" alt="Review Risks and Reviews associated with the Use Case." src="./assets/StakeholderReview_review.png">
 
 Since all stakeholders have approved the Use Case, you may set the global Risk Rating for your Use Case in the Risk section of the Use Case record.
 

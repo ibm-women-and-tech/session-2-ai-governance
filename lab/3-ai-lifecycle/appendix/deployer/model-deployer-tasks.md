@@ -38,9 +38,9 @@ Go to the home screen, on the **My Tasks**, you should find one task:
 
 <img width="800" alt="Deployment Approval Task" src="./assets/deployment-task-ai-committee-approval.png">
 
-This task is not assigned to the **AIOps engineer** but to the **AI Committe**. You need one last review and approval before proceeding to the Deployement.
+This task is not assigned to the **AIOps engineer** but to the **AI Committee**. You need one last review and approval before proceeding to the Deployment.
 
-Impersonate the **AI Committe**, and approve the Use Case for deployment:
+Impersonate the **AI Committee**, and approve the Use Case for deployment:
 
 <img width="800" alt="Deployment Approval" src="./assets/deployment-approve-uc.png">
 
@@ -59,7 +59,7 @@ Once the deployment is done, confirm the deployment in OpenPages:
 
 <img width="800" alt="Confirm Deployment" src="./assets/deployment-confirm-deployment.png">
 
-In the end, your Use Case shoud look like this (with the status **In Operation**):
+In the end, your Use Case should look like this (with the status **In Operation**):
 
 <img width="800" alt="Use Case In Operation" src="./assets/deployment-in-operation.png">
 
@@ -80,6 +80,6 @@ By deploying and tracking your **Agentic RAG prompt**, you ensure **reliable, co
 
 ---
 
-[← Back to main guide](../../README.md)<br>
-[← Back to directory](../../guides-directory.md)
+[← Back to main guide](../../../../README.md)<br>
+[← Back to directory](../../../../guides-directory.md)
  

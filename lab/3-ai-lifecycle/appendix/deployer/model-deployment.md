@@ -234,7 +234,7 @@ At this stage your AI System (Here a simple Chatbot) is live, and users in your 
 
 Good job, you have analyse the issue and even drill down at the transaction level. However, your role is just to deploy the AI Systems and setup monitoring. Once monitoring is setup, alerts such as this one will surfaced as an Issue in the Governance Console and the GRC team will be alerted.
 
-You may be sollicited to diagnose the issue and perform some actions then like:
+You may be solicited to diagnose the issue and perform some actions then like:
 - removing the AI System from production
 - deploying a newer version of the AI System
 
@@ -265,7 +265,6 @@ Following these steps ensures:
 ## Resources
 
 - [IBM Cloud Platform](https://cloud.ibm.com/login)
-- [Steps for creating Deployment Space](https://github.ibm.com/skol/ai-governance-client-bootcamp/blob/main/labs/risk-and-compliance/Instructions/deploy-project.md)
 
 ---
 

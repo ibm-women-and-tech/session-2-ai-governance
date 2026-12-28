@@ -174,7 +174,7 @@ is fully self-contained if you'd like to try it on your own:
 
 ### Role: Model Developer
 - [Developer Tasks — OpenPages governance console](./appendix/developer/model-developer-tasks.md)
-- [Model Development — watsonx.ai notebook guide](./appendix/developer/model-developement.md)
+- [Model Development — watsonx.ai notebook guide](./appendix/developer/model-development.md)
 
 ### Role: Model Validator
 - [Validator Tasks — OpenPages governance console](./appendix/validator/model-validator-tasks.md)

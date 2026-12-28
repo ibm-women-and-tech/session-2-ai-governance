@@ -10,16 +10,10 @@
 2. From the **Hamburger Menu**, navigate to **Resource list**.
 3. Type **gov** in the filter by name search bar 
 4. Select **gov-xxxxxxxxxxxxx**.
-   ![image](https://github.ibm.com/user-attachments/assets/f8209714-7cb9-409f-9404-c308ffc13d89)
 
-5. Select **Launch in Watson Openscale**
-   ![image](https://github.ibm.com/user-attachments/assets/bcbe0902-fb04-4ae4-b0c1-2d75127d5fe1)
+5. Select **Launch in Watson OpenScale**
 
-7.  In the IBM Watson OpenScale dashboard, click on the filter at the right of **Machine learning provider** to select your project
-   ![image](https://github.ibm.com/user-attachments/assets/40713198-707d-467c-8b6e-a05e3763e4a5)
-
-  then select your detached prompt template, **Agentic RAG Testing**
-  ![image](https://github.ibm.com/user-attachments/assets/e622d185-92f2-40b4-9b2f-e13ab121a1c3)
+6. In the IBM Watson OpenScale dashboard, click on the filter at the right of **Machine learning provider** to select your project, then select your detached prompt template, **Agentic RAG Testing**
 
 
 

@@ -57,6 +57,14 @@ Fill in the form using the following example:
 | **Use Case Type**           | AI                                              |
 | **Primary Business Entity** | Techcorp                                        |
 
+> [!NOTE]
+> - **Use Case Type:** in some OpenPages environments this field is not shown. If you do not see it, continue without setting it.
+> - **Primary Business Entity:** if `Techcorp` is not available in the list, create it first:
+>   1. Click the **Hamburger Menu**.
+>   2. Go to **Organization → Business Entity**.
+>   3. Create a new Business Entity named `Techcorp` and **Save** it.
+>   4. Return to the Use Case form and select `Techcorp`.
+
 > *Use your initials to make the Use Case name unique so it is easy to find later. Example: Andrew Smith → `AS_AskHR Automation using Agentic AI`
 
 > All required fields must be completed before you can save.
@@ -79,6 +87,10 @@ After saving:
 
 * Open the newly created Use Case.
 * Select the **Technical Owner** — set it to your own login account.
+
+> [!NOTE]
+> In some OpenPages environments the **Technical Owner** field is not shown on the Use Case page. If you do not see it, skip it and continue with the remaining fields.
+
 * Select the **Stakeholder Department** — set it to **Model Risk**.
 * Click **Save** again.
 
@@ -100,8 +112,8 @@ After saving:
 | **Description**     | Tracks GenAI model for internal HR tasks |
 | **Business Entity** | Techcorp                                 |
 | **Risk Level**      | High                                     |
-| **Use Case Type** | AI                                        |
-| **Technical Owner** | Technical Case Owner : select user used to log into the platform.                                        |
+| **Use Case Type** | AI *(if shown)*                            |
+| **Technical Owner** | Technical Case Owner : select user used to log into the platform. *(if shown)*                                        |
 | **Stakeholder Department** | Model Risk                                     |
 
 After setting the risk level, go to the action tab and click on **Submit for initial approval**.
@@ -207,7 +219,11 @@ Once both assessments are submitted, the risks will be assigned for the use case
 
 - After the assessments, go back to your use case. You can see risks associated in the **Risk** list section:
 
-<img width="800" alt="After the assesments Go back to your use case there you can See Risks associated in Risk List Section" src="./assets/Model50.png"> 
+<img width="800" alt="After the assessments Go back to your use case there you can See Risks associated in Risk List Section" src="./assets/Model50.png"> 
+
+### 9. Associate the EU AI Act Mandate
+
+This step is required — it links your Use Case to the regulation it must comply with.
 
 - You can also see the EU AI Risk Category automatically set after the applicability assessment in the use case In **regulatory information** section. Proceed to add the **mandates** tab and click on **Add**
 

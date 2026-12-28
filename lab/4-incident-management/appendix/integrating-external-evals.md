@@ -6,7 +6,7 @@ Go to the OpenPages application and locate your Use Case (example: `JVP_AskHR Au
 
 The Metric list depends on your Evaluation tool capabilities and the Risk Assessment. During the Risk Assessment, the reviewer identifies particular metrics to monitor.
 
-<img width="800" alt="UseCase Metrics" src="./assets/external-evals1.png">
+<img width="800" alt="Use Case Metrics" src="../assets/external-evals1.png">
 
 ## Step 2: View Collected Metric Values
 
@@ -14,11 +14,11 @@ Click on a Metric to view all Metric Values collected so far. In this example, o
 
 **Note:** Metrics are collected as average scores over a collection period, not for each individual transaction. To collect metrics at the transaction level, implement that functionality in your Evaluation solution. 
  
-<img width="800" alt="Metric Values View" src="./assets/external-evals2.png">
+<img width="800" alt="Metric Values View" src="../assets/external-evals2.png">
 
 ## Step 3: Execute the Notebook
 
-To push metric values to OpenPages programmatically, you will find an example [notebook](./notebook/push-metrics-to-openpages.ipynb), download the notebook and run it locally on your latop or in watsonx.ai Studio:
+To push metric values to OpenPages programmatically, you will find an example [notebook](./notebook/push-metrics-to-openpages.ipynb), download the notebook and run it locally on your laptop or in watsonx.ai Studio:
 
 1. **Setup Environment Variables:** Create a `.env` file with the following variables:
    - `WX_API_KEY`: IBM Cloud API Key
@@ -29,17 +29,17 @@ To push metric values to OpenPages programmatically, you will find an example [n
 2. **Update the Model Name:** Modify the notebook to use your Model Name.
 
 3. **Run All Cells:** Click on Run All to execute the notebook.
-<img width="800" alt="Notebook Execution" src="./assets/external-evals3.png">
+<img width="800" alt="Notebook Execution" src="../assets/external-evals3.png">
 
 ## Step 4: Verify Notebook Completion
 
 Ensure the notebook executes successfully to the end.
-<img width="800" alt="Notebook Completion Output" src="./assets/external-evals4.png">
+<img width="800" alt="Notebook Completion Output" src="../assets/external-evals4.png">
 
 ## Step 5: Review Newly Created Metric Values
 
 Return to the OpenPages application to view the newly created Metric Values.
-<img width="800" alt="Metric Values in OpenPages" src="./assets/external-evals5.png">
+<img width="800" alt="Metric Values in OpenPages" src="../assets/external-evals5.png">
 
 ## Integration Overview
 
@@ -53,7 +53,7 @@ This approach leverages the OpenPages API to integrate external Evaluation appli
 
 This integration demonstrates one integration point between an external evaluation engine and OpenPages MRG. For a complete integration, consider the following integration points:
 
-<img width="800" alt="Metric Values in OpenPages" src="./assets/external-evals6.png">
+<img width="800" alt="Metric Values in OpenPages" src="../assets/external-evals6.png">
 
 Remember that you can also leverage IBM Watson Governance Model Management for out-of-the-box integrations.
 
