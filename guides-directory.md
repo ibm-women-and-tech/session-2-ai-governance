@@ -19,7 +19,7 @@
 | Role | Guide | Description |
 |---|---|---|
 | Model Developer | [Developer Tasks](./lab/3-ai-lifecycle/appendix/developer/model-developer-tasks.md) | OpenPages governance console steps for the Model Developer role |
-| Model Developer | [Model Development](./lab/3-ai-lifecycle/appendix/developer/model-developement.md) | watsonx.ai notebook guide for building the Agentic RAG model |
+| Model Developer | [Model Development](./lab/3-ai-lifecycle/appendix/developer/model-development.md) | watsonx.ai notebook guide for building the Agentic RAG model |
 | Model Validator | [Validator Tasks](./lab/3-ai-lifecycle/appendix/validator/model-validator-tasks.md) | OpenPages governance console steps for the Model Validator role |
 | Model Validator | [Model Validation](./lab/3-ai-lifecycle/appendix/validator/model-validation.md) | OpenScale evaluation guide for validating model quality |
 | AIOps Engineer | [Deployer Tasks](./lab/3-ai-lifecycle/appendix/deployer/model-deployer-tasks.md) | OpenPages governance console steps for the AIOps Engineer role |

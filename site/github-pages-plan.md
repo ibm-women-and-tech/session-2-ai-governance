@@ -94,7 +94,7 @@ Transform the existing `bootcamp-risk-compliance` repo (which maps to the `sessi
 10. Update `README.md` with quick-start instructions.
 
 **Relevant Context**
-- Existing markdown files: `steps/step1/usecase-creation-model-owner.md`, `steps/step1/risk-review-rco.md`, `steps/step2/risk-endorsement-bul.md`, `steps/step3/model-developer-tasks.md`, `steps/step3/model-developement.md`, `steps/step4/model-validator-tasks.md`, `steps/step4/model-validation.md`, `steps/step5/model-deployer-tasks.md`, `steps/step5/model-deployment.md`, `steps/step6/mitigating-incidents.md`, `steps/step6/model-management-evals.md`, `steps/step6/integrating-external-evals.md`.
+- Existing markdown files: `steps/step1/usecase-creation-model-owner.md`, `steps/step1/risk-review-rco.md`, `steps/step2/risk-endorsement-bul.md`, `steps/step3/model-developer-tasks.md`, `steps/step3/model-development.md`, `steps/step4/model-validator-tasks.md`, `steps/step4/model-validation.md`, `steps/step5/model-deployer-tasks.md`, `steps/step5/model-deployment.md`, `steps/step6/mitigating-incidents.md`, `steps/step6/model-management-evals.md`, `steps/step6/integrating-external-evals.md`.
 - Image assets live in `assets/` (root) and `steps/stepN/assets/` per step.
 - `astro.config.mjs` `base` must be set to `/session-2-ai-governance` because this is a project page (not the root org site).
 - The reference repo includes a `remark-base-url.mjs` plugin that rewrites relative image/link paths in markdown to include the `base` prefix — this is critical for images to load correctly on GitHub Pages. Copy the same plugin.

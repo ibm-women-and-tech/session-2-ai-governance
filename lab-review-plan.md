@@ -2,7 +2,7 @@
 
 ## Top-Level Overview
 
-A comprehensive editorial review of all participant-facing lab files and the instructor-prep guide.
+A comprehensive editorial review of all participant-facing lab files.
 The review covers four areas: **broken links**, **unprofessional or unclear language**, **terminology consistency for beginners**, and **structural/flow issues**.
 Each sub-task targets a specific file or tight group of related files so changes stay focused and individually reviewable.
 
@@ -16,7 +16,6 @@ Each sub-task targets a specific file or tight group of related files so changes
 - "easy the collaborate" typo corrected
 - "teams sport" corrected to "team sport"
 - Intro paragraph about José is polished and consistent in tone
-- The link to `./steps/step6/mitigating-incidents.md` in `instructor-prep.md` line 178 is noted (not in README, covered in sub-task 7)
 - Step 3 note clarifies that participants do NOT need to read it during the session (currently already done but wording can be tightened)
 - `[Important]` callout capitalisation standardised
 
@@ -131,7 +130,7 @@ Each sub-task targets a specific file or tight group of related files so changes
 
 **Expected Outcomes:**
 - All three sub-step sections are consistently structured (they are, ✓)
-- The Appendix link to `model-developement.md` has a typo in the filename — this is the actual filename on disk (`model-developement.md` not `model-development.md`) so the link is technically correct; add a note here that this is the filename as it appears
+- The Appendix link to `model-development.md` resolves correctly (the file was renamed from the misspelled `model-developement.md`)
 - "What Happens Next" section transition to Step 4 is clear ✓
 - The file uses `../../README.md` back link — confirm this resolves correctly (it does ✓)
 - No broken links in this file ✓
@@ -147,30 +146,7 @@ Each sub-task targets a specific file or tight group of related files so changes
 
 ---
 
-## Sub-Task 7 — instructor-prep.md
-
-**Intent:** Fix one confirmed broken link and several clarity issues.
-
-**Expected Outcomes:**
-- **Broken link fixed:** Line 178 references `./steps/step6/mitigating-incidents.md` — this path does not exist. The correct path is `./lab/4-incident-management/mitigating-incidents.md`
-- Step numbering confusion: The document body uses "Step 2" and "Step 3" for what the section headers call "Step 2 — Per Use Case: Advance to 'In Operation'" and "Step 3 — Per Use Case: Inject the Failing Metric", but the sub-sections within Step 2 are labeled "3a", "3b", "3c" (referring to the lab's AI Lifecycle step numbering). This is confusing — instructor sees "Step 2 > 3a" which looks like they skipped Step 3. Add a clarifying note that 3a/3b/3c refer to the lab's Step 3 sub-steps.
-- "3a — Model Developer Actions" etc. — add a sentence at the start of Step 2 explicitly stating: "The sub-steps 3a, 3b, 3c below match the lab's Step 3 (AI Lifecycle). You are performing these on behalf of participants."
-- Step overview says "~65 minutes per Use Case" but then says "With 2 instructors splitting 15 Use Cases each, allow 3–4 days" — 65 min × 30 = 32.5 hours / 2 instructors = 16.25 hours each, which is not 3–4 days of 8-hour workdays. This is misleading. Either the time estimate per use case is off, or the day estimate should say "allocate across multiple sessions each day".
-- "Day-of Checklist" note about opening a demo Use Case references "Step 3 (AI Lifecycle Walkthrough) live demo" — but README says Step 3 is reference-only, not a live demo. Clarify this is just to have a ready example to show participants if they ask questions.
-
-**Todo List:**
-1. Fix broken link on line 178: `./steps/step6/mitigating-incidents.md` → `./lab/4-incident-management/mitigating-incidents.md`
-2. Add a sentence at the start of "Step 2" section clarifying that 3a/3b/3c refer to lab Step 3 sub-steps
-3. Fix or clarify the time estimate inconsistency (65 min × 30 Use Cases)
-4. Fix Day-of Checklist item: "Step 3 live demo" → "example Use Case to reference during participant questions about Step 3"
-
-**Relevant Context:** [`instructor-prep.md`](instructor-prep.md:178)
-
-**Status:** [ ] pending
-
----
-
-## Sub-Task 8 — lab/4-incident-management/mitigating-incidents.md
+## Sub-Task 7 — lab/4-incident-management/mitigating-incidents.md
 
 **Intent:** This is the last and most independently-run step; clarity is critical.
 
@@ -179,7 +155,7 @@ Each sub-task targets a specific file or tight group of related files so changes
 - Step 2 says "Document the remediation steps you took, then click Actions → Submit for Approval" but participants haven't actually done any remediation yet (they just created the Action Item). Reword to "Document the remediation steps you plan to take"
 - Step 3 and Step 4 both reference "Actions → Approve" — disambiguate which record (Issue vs. Action Item) each Approve click is on
 - The Appendix note says "They require OpenScale access, which is not available in this lab session" — this is helpful ✓
-- Broken link check: `../../instructor-prep.md` resolves correctly ✓; `../../README.md` resolves correctly ✓; `../../guides-directory.md` resolves correctly ✓; `./appendix/model-management-evals.md` resolves correctly ✓; `./appendix/integrating-external-evals.md` resolves correctly ✓
+- Broken link check: `../../README.md` resolves correctly ✓; `../../guides-directory.md` resolves correctly ✓; `./appendix/model-management-evals.md` resolves correctly ✓; `./appendix/integrating-external-evals.md` resolves correctly ✓
 
 **Todo List:**
 1. In Step 2, reword "Document the remediation steps you took" → "Document the remediation steps you plan to take or have taken"
@@ -193,12 +169,12 @@ Each sub-task targets a specific file or tight group of related files so changes
 
 ---
 
-## Sub-Task 9 — Appendix Files (language quality pass)
+## Sub-Task 8 — Appendix Files (language quality pass)
 
-**Intent:** The appendix files (`model-developement.md`, `model-deployment.md`, `model-validation.md`, `model-developer-tasks.md`, `model-validator-tasks.md`, `model-deployer-tasks.md`, `integrating-external-evals.md`) are self-study references. Fix the most egregious language and broken-link issues without a full rewrite.
+**Intent:** The appendix files (`model-development.md`, `model-deployment.md`, `model-validation.md`, `model-developer-tasks.md`, `model-validator-tasks.md`, `model-deployer-tasks.md`, `integrating-external-evals.md`) are self-study references. Fix the most egregious language and broken-link issues without a full rewrite.
 
 **Expected Outcomes:**
-- `model-developement.md`: filename typo in the file itself is fine (it's the actual filename), but the title "Model Developer's Guide to perform Model Developement on watsonx" has two errors — fix title. Also: `[Credential Guide](../../credential-directory.md)` — `credential-directory.md` **does not exist** in the repo. This is a **broken link**. Either remove the link and write "using the credentials provided by your instructor" or link to the README's Getting Started section.
+- `model-development.md`: the title "Model Developer's Guide to perform Model Development on watsonx" has two errors — fix title. Also: `[Credential Guide](../../credential-directory.md)` — `credential-directory.md` **does not exist** in the repo. This is a **broken link**. Either remove the link and write "using the credentials provided by your instructor" or link to the README's Getting Started section.
 - `model-deployment.md`: "Deployment Responsabilities" heading → "Deployment Responsibilities". `(TOBERESOLVED)` notes are developer drafts — these should be removed or replaced with proper content. The github.ibm.com image URL on line 67 will not render for external participants.
 - `model-validator-tasks.md`: "a crucial world" → "a crucial role". "Granite 4.0" referenced in the note — check whether the lab actually uses Granite 3.3 (the developer tasks file says 3.3, the validator tasks file says 4.0 — this is an inconsistency, pick one).
 - `model-developer-tasks.md`: "As a delevoper or developer manager" → "As a developer or development manager". Markdown link `(General-Purpose AI Code of Practice)[...]` has link/text order swapped — fix to `[General-Purpose AI Code of Practice](...)`.
@@ -206,8 +182,8 @@ Each sub-task targets a specific file or tight group of related files so changes
 - `model-management-evals.md`: "(Note: Production monitoring may have issues at this time.)" — this is a draft note, not appropriate for a published guide. Replace with a factual statement about what the participant will see.
 
 **Todo List:**
-1. `model-developement.md` title: fix "Developement" → "Development" in title
-2. `model-developement.md` line 37: fix broken link `credential-directory.md` → link to README or rephrase as plain text instruction
+1. `model-development.md` title: fix "Developement" → "Development" in title
+2. `model-development.md` line 37: fix broken link `credential-directory.md` → link to README or rephrase as plain text instruction
 3. `model-deployment.md` heading: fix "Responsabilities" → "Responsibilities"
 4. `model-deployment.md`: remove all `(TOBERESOLVED)` draft notes, replace with proper participant-facing text or remove the content block
 5. `model-deployment.md` line 67: remove the github.ibm.com image reference (internal URL, will not load for participants)
@@ -220,7 +196,7 @@ Each sub-task targets a specific file or tight group of related files so changes
 12. `model-management-evals.md`: remove "(Note: Production monitoring may have issues at this time.)" draft comment
 
 **Relevant Context:**
-- [`lab/3-ai-lifecycle/appendix/developer/model-developement.md`](lab/3-ai-lifecycle/appendix/developer/model-developement.md:37)
+- [`lab/3-ai-lifecycle/appendix/developer/model-development.md`](lab/3-ai-lifecycle/appendix/developer/model-development.md:37)
 - [`lab/3-ai-lifecycle/appendix/deployer/model-deployment.md`](lab/3-ai-lifecycle/appendix/deployer/model-deployment.md)
 - [`lab/3-ai-lifecycle/appendix/validator/model-validator-tasks.md`](lab/3-ai-lifecycle/appendix/validator/model-validator-tasks.md)
 - [`lab/3-ai-lifecycle/appendix/developer/model-developer-tasks.md`](lab/3-ai-lifecycle/appendix/developer/model-developer-tasks.md)
@@ -233,7 +209,7 @@ Each sub-task targets a specific file or tight group of related files so changes
 
 ## Implementation Notes
 
-- Sub-tasks 1–8 are the **primary lab files** — these should be done first and are highest priority.
-- Sub-task 9 covers **appendix reference files** — lower urgency but still participant-visible as self-study.
+- Sub-tasks 1–7 are the **primary lab files** — these should be done first and are highest priority.
+- Sub-task 8 covers **appendix reference files** — lower urgency but still participant-visible as self-study.
 - All sub-tasks are independent of each other and can be done in any order.
 - After implementation, do a final pass to confirm all `[← Back to main guide]` and `[← Back to directory]` links resolve correctly across all edited files.
