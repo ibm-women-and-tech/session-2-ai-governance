@@ -19,27 +19,25 @@ const base = import.meta.env.BASE_URL;
     <title>{title} — AI Risk & Compliance</title>
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
   </head>
-  <body class="bg-white text-gray-900 min-h-screen flex flex-col overflow-x-hidden">
+  <body class="min-h-screen flex flex-col overflow-x-hidden">
 
-    <!-- Top nav -->
-    <header class="border-b border-gray-100">
-      <div class="max-w-7xl mx-auto px-8 py-4 flex items-center justify-between">
-        <div class="flex items-center gap-2 text-sm">
-          <a href="https://ibm-women-and-tech.github.io" class="text-violet-600 hover:underline font-medium">IBM Women and Tech</a>
-          <span class="text-gray-300">/</span>
-          <span class="text-gray-500">Session 2</span>
+    <header class="border-b border-rule">
+      <div class="max-w-6xl mx-auto px-6 sm:px-8 py-4 flex items-center justify-between ui text-sm">
+        <div class="flex items-center gap-2">
+          <a href="https://ibm-women-and-tech.github.io" class="text-stamp font-semibold hover:underline underline-offset-4">IBM Women and Tech</a>
+          <span class="text-rule" aria-hidden="true">/</span>
+          <span class="text-mute">Session 2</span>
         </div>
-        <p class="hidden sm:block text-xs tracking-widest uppercase text-gray-400">AI Risk &amp; Compliance</p>
+        <p class="hidden sm:block text-mute">AI risk and compliance</p>
       </div>
     </header>
 
     <slot />
 
-    <!-- Footer -->
-    <footer class="border-t border-gray-100 mt-auto">
-      <div class="max-w-7xl mx-auto px-8 py-5 flex items-center justify-between text-xs text-gray-400">
-        <span>Women &amp; Tech Event Series &nbsp;·&nbsp; IBM Innovation Studio</span>
-        <span>built with <a href="https://astro.build" class="hover:underline">Astro</a></span>
+    <footer class="border-t border-rule mt-auto">
+      <div class="max-w-6xl mx-auto px-6 sm:px-8 py-5 flex flex-wrap gap-x-6 gap-y-1 items-center justify-between ui text-sm text-mute">
+        <span>IBM Women and Tech event series, IBM Innovation Studio</span>
+        <span>Built with <a href="https://astro.build" class="underline underline-offset-4 hover:text-ink">Astro</a></span>
       </div>
     </footer>
 

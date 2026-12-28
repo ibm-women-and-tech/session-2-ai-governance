@@ -3,89 +3,87 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 const base = import.meta.env.BASE_URL;
 
-const fixes = [
+const goals = [
   "Track every AI model from start to finish",
-  "Make sure models follow the rules (GDPR, EU AI Act, etc.)",
-  "Foster collaboration with the development team — without slowing them down",
+  "Make sure models follow the rules (GDPR, EU AI Act, and more)",
+  "Work with the development team without slowing them down",
   "Catch problems early and fix them fast",
   "Keep everything ready for audits",
 ];
 
-const journey = [
-  { number: "01", title: "Use Case Creation", desc: "Create a new AI use case and complete initial risk and compliance assessments.", owner: "Use Case Owner" },
-  { number: "02", title: "Risk & Compliance Review", desc: "Review risk level and compliance applicability; endorse or reject the use case.", owner: "Risk & Compliance Officer" },
-  { number: "03", title: "AI Lifecycle", desc: "3 roles, 3 sub-steps: the instructor walks through model development (3a), validation (3b) and deployment (3c) live — you observe and ask questions.", owner: ["3a · Model Developer", "3b · Model Validator", "3c · AIOps Engineer"], instructor: true, instructorLabel: "Demo" },
-  { number: "04", title: "Incident Management", desc: "Investigate and resolve a production metric breach using the governance console. Beyond today's session — see what you can do next.", owner: "Risk & Compliance Officer", beyondToday: true },
+const prerequisites = [
+  "Access credentials from your instructor",
+  "An IBM Cloud login with your assigned stakeholder role",
+  "Access to OpenPages with MRG (main labs) and Model Management (additional labs)",
 ];
 
 const personas = [
-  { icon: "👤", role: "Use Case Owner", desc: "Defines the AI use case and submits risks for assessment." },
-  { icon: "🛡️", role: "Risk & Compliance Officer", desc: "Reviews, assesses and endorses risk. Manages production incidents." },
-  { icon: "👩‍💻", role: "Model Developer", desc: "Builds and evaluates prompts and agents in Prompt Lab & Agent Lab." },
-  { icon: "🔍", role: "Model Validator", desc: "Validates model performance, hallucination metrics and governance readiness." },
-  { icon: "⚙️", role: "AIOps Engineer", desc: "Deploys and monitors the AI model on watsonx.governance." },
+  { role: "Use Case Owner", desc: "Defines the AI use case and submits risks for assessment." },
+  { role: "Risk & Compliance Officer", desc: "Reviews, assesses and endorses risk. Manages production incidents." },
+  { role: "Model Developer", desc: "Builds and evaluates prompts and agents in Prompt Lab and Agent Lab." },
+  { role: "Model Validator", desc: "Validates model performance, hallucination metrics and governance readiness." },
+  { role: "AIOps Engineer", desc: "Deploys and monitors the AI model on watsonx.governance." },
 ];
 
-const steps = [
+const lab = [
   {
-    number: "0", label: "Getting Started", sublabel: "All participants",
+    number: "0",
+    title: "Getting Started",
+    desc: "Log in to IBM Cloud and open OpenPages.",
+    who: "Everyone",
+    mode: "Setup",
+    guides: [{ title: "Login & Setup", href: `${base}/steps/0-getting-started/getting-started` }],
+  },
+  {
+    number: "1",
+    title: "Use Case Creation",
+    desc: "Create a new AI use case and complete the first risk and compliance assessments.",
+    who: "Use Case Owner",
+    mode: "Hands-on",
     guides: [
-      { title: "Login & Setup", href: `${base}/steps/0-getting-started/getting-started`, type: "Setup" },
+      { title: "Use Case Creation", href: `${base}/steps/1-use-case-creation/usecase-creation-model-owner` },
+      { title: "Risk Review", href: `${base}/steps/1-use-case-creation/risk-review-rco` },
     ],
   },
   {
-    number: "01", label: "Use Case Creation", sublabel: "Use Case Owner",
-    guides: [
-      { title: "Use Case Creation", href: `${base}/steps/1-use-case-creation/usecase-creation-model-owner`, type: "Hands-on" },
-      { title: "Risk Review", href: `${base}/steps/1-use-case-creation/risk-review-rco`, type: "Hands-on" },
-    ],
+    number: "2",
+    title: "Risk & Compliance Review",
+    desc: "Review the risk level and compliance applicability, then endorse or reject the use case.",
+    who: "Risk & Compliance Officer",
+    mode: "Hands-on",
+    guides: [{ title: "Risk Endorsement", href: `${base}/steps/2-risk-compliance-review/risk-endorsement-bul` }],
   },
   {
-    number: "02", label: "Risk & Compliance Review", sublabel: "Risk & Compliance Officer",
-    guides: [
-      { title: "Risk Endorsement", href: `${base}/steps/2-risk-compliance-review/risk-endorsement-bul`, type: "Hands-on" },
-    ],
-  },
-  {
-    number: "03", label: "AI Lifecycle", sublabel: "Demo · 3 roles · 3 sub-steps", instructor: true,
-    guides: [
-      { title: "Full Walkthrough Guide", href: `${base}/steps/3-ai-lifecycle/ai-lifecycle-walkthrough`, type: "Demo" },
-    ],
+    number: "3",
+    title: "AI Lifecycle",
+    desc: "Your instructor walks through three roles live. You watch and ask questions.",
+    who: "Instructor",
+    mode: "Instructor demo",
+    guides: [{ title: "AI Lifecycle Walkthrough", href: `${base}/steps/3-ai-lifecycle/ai-lifecycle-walkthrough` }],
     substeps: [
-      {
-        label: "3a · Model Developer",
-        desc: "Build, evaluate and register the AI model in watsonx.governance",
-        guides: [
-          { title: "Developer Tasks (MRG Console)", href: `${base}/steps/3-ai-lifecycle/appendix/developer/model-developer-tasks` },
-          { title: "Model Development (Model Management)", href: `${base}/steps/3-ai-lifecycle/appendix/developer/model-developement` },
-        ],
-      },
-      {
-        label: "3b · Model Validator",
-        desc: "Run evaluations, verify hallucination metrics and approve for production",
-        guides: [
-          { title: "Validator Tasks (MRG Console)", href: `${base}/steps/3-ai-lifecycle/appendix/validator/model-validator-tasks` },
-          { title: "Model Validation (Model Management)", href: `${base}/steps/3-ai-lifecycle/appendix/validator/model-validation` },
-        ],
-      },
-      {
-        label: "3c · AIOps Engineer",
-        desc: "Deploy to production, set up monitoring and trigger live evaluation",
-        guides: [
-          { title: "Deployer Tasks (MRG Console)", href: `${base}/steps/3-ai-lifecycle/appendix/deployer/model-deployer-tasks` },
-          { title: "Model Deployment (Model Management)", href: `${base}/steps/3-ai-lifecycle/appendix/deployer/model-deployment` },
-        ],
-      },
+      { label: "3a", role: "Model Developer", desc: "Builds, evaluates and registers the AI model." },
+      { label: "3b", role: "Model Validator", desc: "Runs evaluations, checks hallucination metrics and approves for production." },
+      { label: "3c", role: "AIOps Engineer", desc: "Deploys to production, sets up monitoring and triggers a live evaluation." },
+    ],
+    reference: [
+      { title: "3a Developer Tasks (MRG console)", href: `${base}/steps/3-ai-lifecycle/appendix/developer/model-developer-tasks` },
+      { title: "3a Model Development (Model Management)", href: `${base}/steps/3-ai-lifecycle/appendix/developer/model-development` },
+      { title: "3b Validator Tasks (MRG console)", href: `${base}/steps/3-ai-lifecycle/appendix/validator/model-validator-tasks` },
+      { title: "3b Model Validation (Model Management)", href: `${base}/steps/3-ai-lifecycle/appendix/validator/model-validation` },
+      { title: "3c Deployer Tasks (MRG console)", href: `${base}/steps/3-ai-lifecycle/appendix/deployer/model-deployer-tasks` },
+      { title: "3c Model Deployment (Model Management)", href: `${base}/steps/3-ai-lifecycle/appendix/deployer/model-deployment` },
     ],
   },
   {
-    number: "04", label: "Incident Management", sublabel: "Risk & Compliance Officer · Beyond today's session", beyondToday: true,
-    guides: [
-      { title: "Incident Management", href: `${base}/steps/4-incident-management/mitigating-incidents`, type: "Beyond today" },
-    ],
-    appendix: [
-      { title: "Model Management Evaluations", href: `${base}/steps/4-incident-management/appendix/model-management-evals`, type: "Appendix" },
-      { title: "Integrating External Evaluations", href: `${base}/steps/4-incident-management/appendix/integrating-external-evals`, type: "Appendix" },
+    number: "4",
+    title: "Incident Management",
+    desc: "Investigate and resolve a production metric breach in the governance console.",
+    who: "Risk & Compliance Officer",
+    mode: "Beyond today's session",
+    guides: [{ title: "Incident Management", href: `${base}/steps/4-incident-management/mitigating-incidents` }],
+    reference: [
+      { title: "Model Management Evaluations", href: `${base}/steps/4-incident-management/appendix/model-management-evals` },
+      { title: "Integrating External Evaluations", href: `${base}/steps/4-incident-management/appendix/integrating-external-evals` },
     ],
   },
 ];
@@ -93,232 +91,162 @@ const steps = [
 
 <BaseLayout title="Session 2">
 
-  <!-- Hero -->
-  <div class="relative overflow-hidden border-b border-gray-100">
-    <div class="pointer-events-none absolute top-0 right-0 w-[460px] h-[460px] rounded-full translate-x-1/3 -translate-y-1/3"
-         style="background: radial-gradient(circle, rgba(167,139,250,0.28) 0%, rgba(196,181,253,0.08) 55%, transparent 75%);"></div>
-    <div class="pointer-events-none absolute bottom-0 left-0 w-[380px] h-[380px] rounded-full -translate-x-1/3 translate-y-1/3"
-         style="background: radial-gradient(circle, rgba(147,197,253,0.35) 0%, rgba(191,219,254,0.1) 55%, transparent 75%);"></div>
-    <div class="relative max-w-5xl mx-auto px-8 py-16">
-      <p class="text-xs font-semibold tracking-widest uppercase text-violet-500 mb-3">Session 2 &nbsp;·&nbsp; Hands-on Lab</p>
-      <h1 class="text-5xl font-bold leading-tight tracking-tight text-gray-900 max-w-3xl">
-        Managing AI Risk and<br />
-        <span class="text-violet-600">Compliance</span><br />with watsonx.governance
-      </h1>
-      <p class="mt-5 text-base text-gray-500 max-w-xl leading-relaxed">
-        Jose works at <strong>TechCorp Inc.</strong>, a large multinational enterprise using AI to improve HR processes like hiring and employee planning. AI was everywhere, but nobody really knew who built what, whether models were fair and safe, or what to do when something went wrong. So, Jose and his team decided to leverage <strong>watsonx.governance</strong> to make AI governance easy, clear, and reliable.
-      </p>
-      <a href={`${base}/steps/0-getting-started/getting-started`}
-        class="inline-block mt-8 bg-violet-600 hover:bg-violet-700 text-white text-sm font-semibold px-7 py-3 rounded-xl transition-colors">
-        Start the lab →
-      </a>
-    </div>
-  </div>
+  <!-- Hero: a Use Case record, stamped -->
+  <section class="bg-sheet border-b border-rule">
+    <div class="max-w-6xl mx-auto px-6 sm:px-8 pt-8 pb-16 lg:pb-24">
+      <dl class="ui flex flex-wrap gap-x-14 gap-y-3 border-b border-rule pb-5 text-sm">
+        <div>
+          <dt class="text-mute">Use case</dt>
+          <dd class="font-semibold text-base">HR process automation using Agentic AI</dd>
+        </div>
+        <div>
+          <dt class="text-mute">Company</dt>
+          <dd class="font-semibold text-base">TechCorp Inc.</dd>
+        </div>
+      </dl>
 
-  <div class="max-w-5xl mx-auto px-8 py-14 space-y-16">
+      <div class="relative mt-12 lg:mt-16">
+        <h1 class="display text-[clamp(1.4rem,6.2vw,4.5rem)] max-w-[15em] [overflow-wrap:anywhere]">
+          Managing AI risk and compliance with watsonx.governance
+        </h1>
 
-    <!-- What Jose wanted to fix -->
-    <div>
-      <p class="text-xs font-semibold tracking-widest uppercase text-violet-500 mb-2">The Goal</p>
-      <h2 class="text-xl font-bold text-gray-900 mb-2">What Jose wanted to fix</h2>
-      <p class="text-sm text-gray-500 max-w-2xl leading-relaxed mb-6">
-        Jose didn't want to manage critical governance processes through spreadsheets, emails, or Slack messages — he wanted one simple system for it all.
-      </p>
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-        {fixes.map((f) => (
-          <div class="flex items-start gap-2.5 rounded-xl bg-violet-50 border border-violet-100 px-4 py-3">
-            <span class="text-violet-500 mt-0.5 shrink-0">✅</span>
-            <span class="text-sm text-gray-700 leading-relaxed">{f}</span>
-          </div>
-        ))}
+        <div class="mt-10 lg:mt-0 lg:absolute lg:right-0 lg:-bottom-14">
+          <span class="stamp">Approved for development</span>
+        </div>
       </div>
-    </div>
 
-    <!-- Prerequisites -->
-    <div class="border border-violet-200 bg-violet-50 rounded-2xl p-7">
-      <p class="text-xs font-semibold tracking-widest uppercase text-violet-500 mb-2">Before you start</p>
-      <h2 class="text-base font-semibold text-gray-900 mb-4">Prerequisites</h2>
-      <ul class="text-sm text-gray-600 space-y-2">
-        <li class="flex gap-2"><span class="text-violet-400 font-bold mt-0.5">·</span> Access credentials provided by the instructor</li>
-        <li class="flex gap-2"><span class="text-violet-400 font-bold mt-0.5">·</span> IBM Cloud login with assigned stakeholder role</li>
-        <li class="flex gap-2"><span class="text-violet-400 font-bold mt-0.5">·</span> Services: OpenPages with MRG (Main Labs), Model Management (Additional Labs)</li>
-      </ul>
-      <p class="mt-4 text-xs text-gray-500 leading-relaxed border-t border-violet-200 pt-4">
-        💡 In this lab you'll work through a real AI Governance use case with your team, each member taking on one of the personas below. For simplicity, every profile is granted privileges to run any persona's steps, through the <strong>watsonx-governance MRG Master</strong> profile.
+      <p class="mt-12 max-w-[60ch] text-lg leading-[1.75]">
+        José works at TechCorp Inc., a large multinational that uses AI to improve HR processes like hiring and employee planning. AI was everywhere, but nobody knew who built what, whether the models were fair and safe, or what to do when something went wrong. So José and his team chose watsonx.governance to make AI governance clear and reliable.
       </p>
+
+      <a href={`${base}/steps/0-getting-started/getting-started`} class="btn mt-8">Start the lab</a>
     </div>
+  </section>
+
+  <div class="max-w-6xl mx-auto px-6 sm:px-8 py-16 space-y-20">
+
+    <!-- Before you start -->
+    <section class="grid lg:grid-cols-[13rem_1fr] gap-x-10 gap-y-4">
+      <h2 class="display text-2xl">Before you start</h2>
+      <div>
+        <ul class="space-y-2 max-w-[60ch]">
+          {prerequisites.map((p) => (
+            <li class="flex gap-3"><span class="mt-[0.6em] size-2 shrink-0 bg-stamp" aria-hidden="true"></span>{p}</li>
+          ))}
+        </ul>
+        <p class="mt-6 max-w-[60ch] text-mute">
+          You will work through a real AI governance use case with your team, and each member takes on one persona. To keep things simple, every profile can run any persona's steps through the <strong class="text-ink">watsonx-governance MRG Master</strong> profile.
+        </p>
+      </div>
+    </section>
+
+    <!-- The lab: one ledger of steps -->
+    <section>
+      <h2 class="display text-2xl">Lab guides</h2>
+      <p class="mt-3 max-w-[60ch] text-mute">Work from top to bottom. Your instructor leads step 3, and step 4 is yours to try after the session.</p>
+
+      <ol class="mt-8 border-b border-rule">
+        {lab.map((step) => (
+          <li class="grid grid-cols-[2.75rem_1fr] md:grid-cols-[4.5rem_1fr_15rem] gap-x-4 gap-y-3 py-8 border-t border-rule">
+            <span class="display text-3xl text-stamp leading-none pt-1">{step.number}</span>
+
+            <div class="min-w-0">
+              <h3 class="ui font-bold text-xl leading-tight">{step.title}</h3>
+              <p class="mt-2 max-w-[56ch]">{step.desc}</p>
+
+              {step.substeps && (
+                <ul class="mt-4 space-y-2 max-w-[56ch]">
+                  {step.substeps.map((s) => (
+                    <li class="flex gap-3">
+                      <span class="ui font-bold text-stamp w-6 shrink-0">{s.label}</span>
+                      <span><strong class="ui font-semibold">{s.role}.</strong> {s.desc}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+
+              <ul class="mt-4 flex flex-wrap gap-x-6 gap-y-1 ui font-semibold">
+                {step.guides.map((g) => (
+                  <li><a href={g.href} class="ledger-link">{g.title}</a></li>
+                ))}
+              </ul>
+
+              {step.reference && (
+                <details class="mt-4 ui text-sm">
+                  <summary class="text-mute hover:text-ink">Reference guides ({step.reference.length})</summary>
+                  <ul class="mt-2 ml-[1.1em] space-y-1">
+                    {step.reference.map((g) => (
+                      <li><a href={g.href} class="ledger-link">{g.title}</a></li>
+                    ))}
+                  </ul>
+                </details>
+              )}
+            </div>
+
+            <div class="col-start-2 md:col-start-3 ui text-sm">
+              <p class="font-semibold">{step.who}</p>
+              {step.mode === 'Instructor demo'
+                ? <p class="mt-1"><span class="marker">{step.mode}</span></p>
+                : <p class="mt-1 text-mute">{step.mode}</p>}
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
 
     <!-- Personas -->
-    <div>
-      <p class="text-xs font-semibold tracking-widest uppercase text-violet-500 mb-2">The Team</p>
-      <h2 class="text-xl font-bold text-gray-900 mb-6">Who's involved in AI Governance?</h2>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+    <section class="grid lg:grid-cols-[13rem_1fr] gap-x-10 gap-y-6">
+      <h2 class="display text-2xl">Who is involved in AI governance</h2>
+      <dl class="grid sm:grid-cols-2 gap-x-10 gap-y-6">
         {personas.map((p) => (
-          <div class="flex gap-3 border border-gray-100 rounded-xl p-4 bg-gray-50">
-            <span class="text-2xl">{p.icon}</span>
-            <div>
-              <p class="text-sm font-semibold text-gray-900">{p.role}</p>
-              <p class="text-xs text-gray-500 mt-1 leading-relaxed">{p.desc}</p>
-            </div>
+          <div>
+            <dt class="ui font-bold">{p.role}</dt>
+            <dd class="mt-1 text-mute">{p.desc}</dd>
           </div>
         ))}
-      </div>
-    </div>
+      </dl>
+    </section>
 
-    <!-- AI Governance Journey -->
-    <div>
-      <p class="text-xs font-semibold tracking-widest uppercase text-violet-500 mb-2">The Journey</p>
-      <h2 class="text-xl font-bold text-gray-900 mb-2">The AI Governance journey in 4 activities</h2>
-      <p class="text-sm text-gray-500 max-w-2xl leading-relaxed mb-8">
-        A simple, structured process for managing AI models from idea to remediation — the same one Jose's team uses today. Step 3 covers the full AI lifecycle across 3 roles and is led by the instructor.
-      </p>
-
-      <div class="rounded-2xl border border-gray-200 overflow-hidden">
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 lg:divide-x divide-gray-100">
-          {journey.map((j) => (
-            <div class={`p-5 flex flex-col ${j.instructor ? 'bg-gray-50' : 'bg-gray-50'}`}>
-              <div class="flex items-center gap-2 mb-2">
-                <span class="inline-flex items-center justify-center w-6 h-6 rounded-md border text-[11px] font-bold shrink-0 bg-violet-100 border-violet-200 text-violet-700">
-                  {j.number}
-                </span>
-                {j.instructor && <span class="text-[10px] font-medium text-gray-400">Demo</span>}
-                {j.beyondToday && <span class="text-[10px] font-medium text-gray-400">Beyond today's session</span>}
-              </div>
-              <p class="text-sm font-semibold text-gray-900 leading-snug">{j.title}</p>
-              <p class="text-xs text-gray-500 mt-1.5 leading-relaxed flex-1">{j.desc}</p>
-              {Array.isArray(j.owner)
-                ? <ul class="mt-3 flex flex-col gap-0.5">{j.owner.map((o) => <li class="text-[11px] text-violet-500 font-medium leading-snug">{o}</li>)}</ul>
-                : <p class="text-[11px] text-violet-500 font-medium mt-3 leading-snug">{j.owner}</p>
-              }
-            </div>
-          ))}
-        </div>
-        <div class="bg-violet-600 text-white text-center text-xs font-semibold tracking-wide uppercase py-2.5">
-          Continuous AI Governance
-        </div>
-      </div>
-    </div>
-
-    <!-- Lab Guides -->
-    <div>
-      <p class="text-xs font-semibold tracking-widest uppercase text-violet-500 mb-2">The Guides</p>
-      <h2 class="text-xl font-bold text-gray-900 mb-8">Lab guides directory</h2>
-
-      <div class="space-y-4">
-        {steps.map((step) => (
-          <div class="border border-gray-200 rounded-2xl overflow-hidden">
-
-            <!-- Step header -->
-            <div class="flex items-center gap-3 px-5 py-3 border-b bg-gray-50 border-gray-200">
-              <span class="flex items-center justify-center w-7 h-7 rounded-lg bg-violet-100 border border-violet-200 text-violet-700 text-xs font-bold shrink-0">
-                {step.number}
-              </span>
-              <div class="flex-1">
-                <span class="text-sm font-semibold text-gray-700">{step.label}</span>
-                <span class="ml-2 text-xs text-gray-400">{step.sublabel}</span>
-              </div>
-              {step.instructor && (
-                <span class="text-[10px] text-gray-400 font-medium">
-                  Demo
-                </span>
-              )}
-              {step.beyondToday && (
-                <span class="text-[10px] text-gray-400 font-medium">
-                  Beyond today's session
-                </span>
-              )}
-            </div>
-
-            <!-- Main guides -->
-            <div class="divide-y divide-gray-100">
-              {step.guides.map((guide) => (
-                <a href={guide.href}
-                   class="flex items-center justify-between px-5 py-3 hover:bg-violet-50 transition-colors group">
-                  <span class="text-sm text-gray-800 group-hover:text-violet-700 font-medium">{guide.title}</span>
-                  <span class={`text-xs rounded px-2 py-0.5 shrink-0 ml-4 ${guide.type === 'Demo' ? 'text-violet-600 bg-violet-100' : guide.type === 'Hands-on' ? 'text-green-700 bg-green-50' : 'text-gray-400 bg-gray-100'}`}>{guide.type}</span>
-                </a>
-              ))}
-            </div>
-
-            <!-- Step 3 sub-steps: 3a / 3b / 3c role sections -->
-            {step.substeps && (
-              <div class="border-t border-gray-100 bg-white">
-                <p class="px-5 pt-3 pb-1 text-[11px] font-semibold uppercase tracking-wider text-gray-400">Sub-steps — instructor demonstrates each role</p>
-                <div class="divide-y divide-gray-100">
-                  {step.substeps.map((sub) => (
-                    <div class="px-5 py-3">
-                      <div class="flex items-center gap-2 mb-1.5">
-                        <span class="text-xs font-semibold text-gray-700">{sub.label}</span>
-                        <span class="text-xs text-gray-400 leading-snug">{sub.desc}</span>
-                      </div>
-                      <div class="flex flex-wrap gap-2 mt-1">
-                        {sub.guides.map((g) => (
-                          <a href={g.href}
-                             class="text-xs text-violet-600 hover:text-violet-800 hover:underline underline-offset-2">
-                            {g.title} →
-                          </a>
-                        ))}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            <!-- Appendix guides (Step 4) -->
-            {step.appendix && (
-              <div class="border-t border-gray-100 bg-white">
-                <p class="px-5 pt-3 pb-1 text-[11px] font-semibold uppercase tracking-wider text-gray-400">Appendix — Advanced options</p>
-                <div class="divide-y divide-gray-50">
-                  {step.appendix.map((guide) => (
-                    <a href={guide.href}
-                       class="flex items-center justify-between px-5 py-2 hover:bg-gray-50 transition-colors group">
-                      <span class="text-xs text-gray-500 group-hover:text-violet-600">{guide.title}</span>
-                      <span class="text-[10px] text-gray-300 bg-gray-50 rounded px-2 py-0.5 shrink-0 ml-4">{guide.type}</span>
-                    </a>
-                  ))}
-                </div>
-              </div>
-            )}
-
-          </div>
-        ))}
-      </div>
-    </div>
-
-    <!-- What Jose says now -->
-    <div>
-      <p class="text-xs font-semibold tracking-widest uppercase text-violet-500 mb-2">The Result</p>
-      <h2 class="text-xl font-bold text-gray-900 mb-2">What Jose says now</h2>
-      <p class="text-sm text-gray-500 max-w-2xl leading-relaxed mb-6">
-        With watsonx.governance in place, Jose's team finally has one clear process from intake to remediation — every model is tracked, every risk assessed, and audits are no longer a scramble.
-      </p>
-      <blockquote class="relative border-l-4 border-violet-400 bg-violet-50 rounded-r-2xl px-8 py-7 overflow-hidden">
-        <span class="pointer-events-none absolute -top-4 -left-1 text-7xl font-serif text-violet-200 select-none">&ldquo;</span>
-        <p class="relative text-base text-violet-900 italic leading-relaxed max-w-2xl">
-          Before watsonx.governance, we had no clear process. Now everyone knows what to do, models are better, and we're always ready for audits.
+    <!-- José's goals -->
+    <section class="grid lg:grid-cols-[13rem_1fr] gap-x-10 gap-y-4">
+      <h2 class="display text-2xl">What José wanted to fix</h2>
+      <div>
+        <p class="max-w-[60ch]">
+          José did not want to run critical governance processes through spreadsheets, emails and Slack messages. He wanted one system for all of it.
         </p>
-        <footer class="relative mt-3 text-xs text-violet-500 font-semibold">— Jose, Chief Risk Officer, TechCorp Inc.</footer>
-      </blockquote>
-    </div>
+        <ul class="mt-5 space-y-2 max-w-[60ch]">
+          {goals.map((g) => (
+            <li class="flex gap-3"><span class="mt-[0.6em] size-2 shrink-0 bg-stamp" aria-hidden="true"></span>{g}</li>
+          ))}
+        </ul>
+      </div>
+    </section>
 
-    <!-- Congratulations / wrap-up -->
-    <div class="border border-gray-200 rounded-2xl p-7">
-      <p class="text-xs font-semibold tracking-widest uppercase text-violet-500 mb-2">🎉 By the end of today's session</p>
-      <h2 class="text-base font-semibold text-gray-900 mb-4">You'll have helped govern this Agentic AI use case by</h2>
-      <ul class="text-sm text-gray-600 space-y-2 mb-5">
-        <li class="flex gap-2"><span class="text-violet-400 font-bold mt-0.5">·</span> Validating risk levels</li>
-        <li class="flex gap-2"><span class="text-violet-400 font-bold mt-0.5">·</span> Confirming regulatory and internal compliance</li>
-        <li class="flex gap-2"><span class="text-violet-400 font-bold mt-0.5">·</span> Approving only well-governed use cases</li>
-      </ul>
-      <p class="text-xs text-gray-500 leading-relaxed border-t border-gray-100 pt-4">
-        🛡️ Governance is not a one-time check — it's a continuous loop of accountability and alignment.
-        <br />
-        Beyond today's session — see what you can do next: try
-        <a href={`${base}/steps/4-incident-management/mitigating-incidents`} class="text-violet-600 hover:underline font-medium">Step 4 — Incident Management</a>
-        on your own to close the loop and resolve a live production incident.
-      </p>
-    </div>
+    <!-- What José says now -->
+    <section class="border-t border-rule pt-12">
+      <figure class="max-w-3xl">
+        <blockquote class="text-[clamp(1.4rem,3vw,2rem)] leading-snug italic">
+          Before watsonx.governance, we had no clear process. Now everyone knows what to do, models are better, and we're always ready for audits.
+        </blockquote>
+        <figcaption class="mt-4 ui text-mute">José, Chief Risk Officer, TechCorp Inc.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Wrap-up -->
+    <section class="grid lg:grid-cols-[13rem_1fr] gap-x-10 gap-y-4">
+      <h2 class="display text-2xl">By the end of today</h2>
+      <div>
+        <p class="max-w-[60ch]">You will have helped govern this agentic AI use case by:</p>
+        <ul class="mt-4 space-y-2 max-w-[60ch]">
+          <li class="flex gap-3"><span class="mt-[0.6em] size-2 shrink-0 bg-stamp" aria-hidden="true"></span>Validating risk levels</li>
+          <li class="flex gap-3"><span class="mt-[0.6em] size-2 shrink-0 bg-stamp" aria-hidden="true"></span>Confirming regulatory and internal compliance</li>
+          <li class="flex gap-3"><span class="mt-[0.6em] size-2 shrink-0 bg-stamp" aria-hidden="true"></span>Approving only well-governed use cases</li>
+        </ul>
+        <p class="mt-6 max-w-[60ch] text-mute">
+          Governance is not a one-time check. It is a continuous loop of accountability and alignment. After the session, try <a href={`${base}/steps/4-incident-management/mitigating-incidents`} class="ledger-link font-semibold">Incident Management</a> on your own to resolve a live production incident.
+        </p>
+      </div>
+    </section>
 
   </div>
 

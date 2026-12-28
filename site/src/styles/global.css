@@ -1,22 +1,292 @@
+@import "@fontsource-variable/ibm-plex-sans/wght.css";
+@import "@fontsource/ibm-plex-serif/latin-400.css";
+@import "@fontsource/ibm-plex-serif/latin-400-italic.css";
+@import "@fontsource/ibm-plex-serif/latin-700.css";
+@import "@fontsource/ibm-plex-serif/latin-700-italic.css";
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
 
+@theme {
+  --font-display: "IBM Plex Sans Variable", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "IBM Plex Serif", Georgia, serif;
+
+  --color-paper: #f1f5ec;   /* ledger sheet, the page */
+  --color-sheet: #fafbf6;   /* a clean form laid on the ledger */
+  --color-ink: #17302a;     /* pine ink */
+  --color-mute: #50665c;
+  --color-rule: #bccbb9;
+  --color-stamp: #7c3aed;   /* the original violet (Tailwind violet-600) */
+  --color-stamp-wash: #ede9fe;
+  --color-marker: #f2b632;  /* highlighter: instructor-led */
+}
+
 html {
   scroll-behavior: smooth;
+  background: var(--color-paper);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  background: var(--color-paper);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-stamp);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+::selection {
+  background: var(--color-marker);
+  color: var(--color-ink);
+}
+
+/* Headings and navigation use IBM Plex Sans */
+.display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.015em;
+}
+
+.ui {
+  font-family: var(--font-display);
+}
+
+/* ---------- Stamp: the one memorable moment ---------- */
+.stamp {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.1rem, 2.4vw, 1.65rem);
+  line-height: 1.1;
+  color: var(--color-stamp);
+  border: 3px solid currentColor;
+  outline: 1.5px solid currentColor;
+  outline-offset: 3px;
+  padding: 0.55rem 1rem;
+  background: rgba(250, 251, 246, 0.55);
+  mix-blend-mode: multiply;
+  transform: rotate(-4deg);
+  animation: stamp-down 480ms cubic-bezier(0.2, 0.9, 0.3, 1.15) 450ms both;
+}
+
+@keyframes stamp-down {
+  from {
+    opacity: 0;
+    transform: rotate(-10deg) scale(1.7);
+  }
+  55% {
+    opacity: 1;
+  }
+  to {
+    opacity: 1;
+    transform: rotate(-4deg) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stamp {
+    animation: none;
+  }
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1rem;
+  background: var(--color-stamp);
+  color: var(--color-sheet);
+  padding: 0.8rem 1.6rem;
+  border-radius: 2px;
+  transition: background-color 150ms;
+}
+
+.btn:hover {
+  background: var(--color-ink);
+}
+
+/* ---------- Ledger of steps (home) ---------- */
+.ledger-link {
+  color: var(--color-stamp);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.ledger-link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.marker {
+  background: linear-gradient(transparent 12%, var(--color-marker) 12%, var(--color-marker) 88%, transparent 88%);
+  padding: 0 0.3em;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+details > summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+details > summary::before {
+  content: "+";
+  display: inline-block;
+  width: 1.1em;
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+details[open] > summary::before {
+  content: "\2212";
+}
+
+/* ---------- Lab guide prose ---------- */
+.prose {
+  --tw-prose-body: var(--color-ink);
+  --tw-prose-headings: var(--color-ink);
+  --tw-prose-lead: var(--color-mute);
+  --tw-prose-links: var(--color-stamp);
+  --tw-prose-bold: var(--color-ink);
+  --tw-prose-counters: var(--color-stamp);
+  --tw-prose-bullets: var(--color-stamp);
+  --tw-prose-hr: var(--color-rule);
+  --tw-prose-quotes: var(--color-ink);
+  --tw-prose-quote-borders: var(--color-stamp);
+  --tw-prose-captions: var(--color-mute);
+  --tw-prose-code: var(--color-ink);
+  --tw-prose-pre-code: var(--color-sheet);
+  --tw-prose-pre-bg: var(--color-ink);
+  --tw-prose-th-borders: var(--color-ink);
+  --tw-prose-td-borders: var(--color-rule);
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+
+.prose :where(p, ul, ol, blockquote, h2, h3, h4, pre) {
+  max-width: 66ch;
 }
 
 .prose :is(h1, h2, h3, h4) {
   scroll-margin-top: 1.5rem;
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+  line-height: 1.2;
 }
 
-/* Mobile step navigation drawer (DocsLayout) */
+/* The page header already carries the title; the guide's own h1 becomes a subtitle */
+.prose h1 {
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin: 0 0 1.5rem;
+  color: var(--color-mute);
+}
+
+/* An hr before an h2 would double up with the h2's own rule */
+.prose hr {
+  display: none;
+}
+
+.prose h2 {
+  font-weight: 700;
+  font-size: 1.7rem;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-rule);
+}
+
+.prose h3 {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.prose a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.prose a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.prose :where(code):not(pre code) {
+  background: var(--color-stamp-wash);
+  padding: 0.1em 0.35em;
+  border-radius: 2px;
+  font-size: 0.88em;
+}
+
+.prose :where(code)::before,
+.prose :where(code)::after {
+  content: none;
+}
+
+/* Callouts: a stamped margin note on the form */
+.prose blockquote {
+  font-style: normal;
+  font-weight: 400;
+  quotes: none;
+  background: var(--color-sheet);
+  border-left: 4px solid var(--color-stamp);
+  border-radius: 0;
+  padding: 0.9rem 1.25rem;
+}
+
+.prose blockquote p::before,
+.prose blockquote p::after {
+  content: none;
+}
+
+.prose blockquote > :first-child {
+  margin-top: 0;
+}
+
+.prose blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+.prose img {
+  cursor: zoom-in;
+  border: 1px solid var(--color-rule);
+  border-radius: 3px;
+  background: var(--color-sheet);
+}
+
+.prose table {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+}
+
+.prose th {
+  font-weight: 700;
+}
+
+/* ---------- Mobile step navigation drawer (DocsLayout) ---------- */
 @media (max-width: 767px) {
   #sidebar-nav {
     display: none;
     position: fixed;
     inset: 0;
     z-index: 50;
-    background: white;
+    background: var(--color-paper);
     overflow-y: auto;
     padding-top: 1.25rem;
   }
@@ -26,17 +296,13 @@ html {
   }
 }
 
-/* Click-to-zoom lightbox for lab screenshots */
-.prose img {
-  cursor: zoom-in;
-}
-
+/* ---------- Click-to-zoom lightbox for lab screenshots ---------- */
 #img-lightbox {
   display: none;
   position: fixed;
   inset: 0;
   z-index: 60;
-  background: rgba(15, 15, 20, 0.9);
+  background: rgba(15, 25, 22, 0.92);
   align-items: center;
   justify-content: center;
   padding: 2rem;
@@ -50,7 +316,7 @@ html {
 #img-lightbox img {
   max-width: 100%;
   max-height: 100%;
-  border-radius: 0.5rem;
+  border-radius: 3px;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
 }
 
@@ -61,7 +327,7 @@ html {
   color: white;
   font-size: 1.75rem;
   line-height: 1;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.12);
   border-radius: 9999px;
   width: 2.5rem;
   height: 2.5rem;

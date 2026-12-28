@@ -28,10 +28,10 @@ const stepLabels: Record<string, string> = {
 
 const stepNumbers: Record<string, string> = {
   '0-getting-started':        '0',
-  '1-use-case-creation':      '01',
-  '2-risk-compliance-review': '02',
-  '3-ai-lifecycle':           '03',
-  '4-incident-management':    '04',
+  '1-use-case-creation':      '1',
+  '2-risk-compliance-review': '2',
+  '3-ai-lifecycle':           '3',
+  '4-incident-management':    '4',
 };
 
 const slugTitles: Record<string, string> = {
@@ -41,7 +41,7 @@ const slugTitles: Record<string, string> = {
   'risk-endorsement-bul':         'Risk Endorsement',
   'ai-lifecycle-walkthrough':     'AI Lifecycle Walkthrough',
   'model-developer-tasks':        'Developer Tasks',
-  'model-developement':           'Model Development',
+  'model-development':           'Model Development',
   'model-validator-tasks':        'Validator Tasks',
   'model-validation':             'Model Validation',
   'model-deployer-tasks':         'Deployer Tasks',
@@ -86,23 +86,16 @@ const contentLinksConfig = JSON.stringify({ siteBase: base, stepBase, routeMap }
 ---
 
 <DocsLayout title={pageTitle} currentPath={currentPath} headings={tocHeadings}>
-  <!-- Page header -->
-  <div class="mb-8 pb-6 border-b border-gray-100">
-    <p class="text-xs font-semibold tracking-widest uppercase text-violet-500 mb-2">
-      Step {stepNumber} &nbsp;·&nbsp; {stepLabel}
-    </p>
-    <h1 class="text-3xl font-bold text-gray-900">{pageTitle}</h1>
+  <!-- Page header: the step number leads, like a record number -->
+  <div class="mb-10 pb-6 border-b border-rule flex items-start gap-5">
+    <span class="display text-6xl text-stamp leading-none" aria-hidden="true">{stepNumber}</span>
+    <div>
+      <h1 class="display text-[clamp(1.6rem,4vw,2.5rem)]">{pageTitle}</h1>
+      <p class="ui mt-2 text-mute">Step {stepNumber}, {stepLabel}</p>
+    </div>
   </div>
 
-  <article
-    data-assets-base={stepBase}
-    class="prose prose-slate max-w-none
-      prose-headings:font-bold prose-headings:text-gray-900
-      prose-a:text-violet-600 prose-a:no-underline prose-a:hover:underline
-      prose-code:bg-gray-100 prose-code:px-1 prose-code:rounded prose-code:text-sm
-      prose-img:rounded-lg prose-img:border prose-img:border-gray-200 prose-img:shadow-sm
-      prose-blockquote:border-violet-300 prose-blockquote:bg-violet-50 prose-blockquote:rounded-r-lg
-      prose-table:text-sm">
+  <article data-assets-base={stepBase} class="prose max-w-[52rem]">
     <Content />
   </article>
 
