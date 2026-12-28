@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import ProductNotice from '../components/ProductNotice.astro';
 
 interface Heading {
   depth: number;
@@ -115,6 +116,8 @@ const activeStepIndex = steps.findIndex(g =>
         ))}
       </div>
     </header>
+
+    <ProductNotice />
 
     <div class="flex flex-1 max-w-[90rem] mx-auto w-full">
 
