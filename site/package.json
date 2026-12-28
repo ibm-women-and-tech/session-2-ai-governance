@@ -14,7 +14,7 @@
   "dependencies": {
     "@fontsource-variable/ibm-plex-sans": "^6.0.1",
     "@fontsource/ibm-plex-serif": "^6.0.1",
-    "astro": "^7.1.6"
+    "astro": "^7.3.8"
   },
   "devDependencies": {
     "@tailwindcss/typography": "^0.5.20",
